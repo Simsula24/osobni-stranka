@@ -38,6 +38,11 @@ img {
 
 a {
   color: var(--link);
+  transition: text-decoration-thickness 0.3s;
+}
+
+a:hover {
+  text-decoration-thickness: 0.2rem;
 }
 
 :focus-visible {
@@ -188,7 +193,17 @@ td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {

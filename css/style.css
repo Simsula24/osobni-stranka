@@ -1,0 +1,134 @@
+:root {
+  --text: #1f2328;
+  --bg: #ffffff;
+  --bg-top: #e8eef7;
+  --link: #0b57d0;
+  --border: #6b7280;
+  --card-bg: rgb(255 255 255 / 0.7);
+  --card-solid: #ffffff;
+  --focus: #b45309;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image: linear-gradient(var(--bg-top), var(--bg) 30rem);
+  background-repeat: no-repeat;
+  overflow-wrap: break-word;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 30rem;
+  width: auto;
+  height: auto;
+}
+
+a {
+  color: var(--link);
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--focus);
+  outline-offset: 0.15rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999em;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  background-color: var(--card-solid);
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0;
+}
+
+.card {
+  margin-block: 1rem;
+  padding: 0 1rem 1rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--card-bg);
+  backdrop-filter: blur(0.5rem);
+  animation: card-in 0.6s ease-out;
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 0.0625rem solid var(--border);
+  text-align: left;
+}
+
+@media (min-width: 40em) {
+  /* TODO */
+}
+
+@media (min-width: 60em) {
+  /* TODO */
+}
+
+@media (min-width: 80em) {
+  /* TODO */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* TODO */
+  }
+}
+
+@media (prefers-contrast: more) {
+  /* TODO */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* TODO */
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
+@media (forced-colors: active) {
+  /* TODO */
+}

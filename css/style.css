@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --text: #1f2328;
   --bg: #ffffff;
   --bg-top: #e8eef7;
@@ -135,7 +136,15 @@ td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --text: #e8eaed;
+    --bg: #121417;
+    --bg-top: #1b2330;
+    --link: #8ab4f8;
+    --border: #9aa0a6;
+    --card-bg: rgb(30 33 38 / 0.7);
+    --card-solid: #1e2126;
+    --focus: #ffbf47;
   }
 }
 

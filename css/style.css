@@ -175,6 +175,18 @@ td {
   }
 }
 
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --text: #ffffff;
+    --bg: #000000;
+    --link: #ffff80;
+    --border: #ffffff;
+    --card-bg: #000000;
+    --card-solid: #000000;
+    --focus: #ffff80;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }

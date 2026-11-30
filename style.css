@@ -31,3 +31,7 @@
 @media (forced-colors: active) {
   /* TODO */
 }
+
+.selfie {
+  width: 12rem;
+}

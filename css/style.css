@@ -214,5 +214,17 @@ td {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  th,
+  td {
+    border: 0.125rem solid CanvasText;
+  }
+
+  .skip-link:focus {
+    border: 0.125rem solid LinkText;
+  }
+
+  :focus-visible {
+    outline: 0.2rem solid Highlight;
+  }
 }

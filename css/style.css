@@ -36,6 +36,10 @@ img {
   height: auto;
 }
 
+.selfie {
+  width: 12rem;
+}
+
 a {
   color: var(--link);
   transition: text-decoration-thickness 0.3s;

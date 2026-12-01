@@ -5,7 +5,7 @@
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 | 100 |
-| WAVE (Errors a Contrast Errors) | 0 a 0 (2 Alerts), webová verze wave.webaim.org | TODO |
+| WAVE (Errors a Contrast Errors) | 0 a 0 (2 Alerts), webová verze wave.webaim.org | 0 a 0 (1 Alert „Long alternative text“, posouzen jako v pořádku) |
 | Test klávesnicí | Všechny odkazy dostupné, fokus viditelný, skip link funguje | Beze změny, nikde se neuvízne |
 
 ## Nalezené problémy a jejich opravy
@@ -31,13 +31,6 @@
 Specifikace: https://www.w3.org/TR/WCAG22/ (kritérium najdete podle čísla).
 Úrovně A a AA mají dohromady 55 kritérií (31 úrovně A a 24 úrovně AA). Kritérium
 4.1.1 Parsing bylo ve verzi 2.2 odstraněno, proto v tabulce není.
-
-U každého kritéria nahraďte TODO. Ve sloupci Stav ponechte jedno ze tří slov:
-
-- **Splněno**: do posledního sloupce napište, kde a jak (například „všechny obrázky mají alt“).
-- **Nevztahuje se**: do posledního sloupce napište, proč (například „na stránce není video“).
-- **Nesplněno**: kritérium opravte a stav změňte. V odevzdané verzi nesmí zůstat žádné
-  Nesplněno ani TODO.
 
 Kritéria označená „nové“ přibyla ve verzi 2.2.
 

@@ -76,6 +76,12 @@ nav a {
   padding: 0.5rem 0;
 }
 
+address a {
+  display: inline-block;
+  min-height: 1.5rem;
+  padding-block: 0.25rem;
+}
+
 .card {
   margin-block: 1rem;
   padding: 0 1rem 1rem;
